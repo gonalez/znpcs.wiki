@@ -21,11 +21,11 @@
     * [CHAT](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#chat)
     * [MESSAGE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#message)
     * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#server)
-* Toggle
-    * LOOK
-    * HOLO
-    * MIRROR
-    * GLOW
+* [Toggle](https://github.com/ZNetworkW/znpc-servers/wiki/commands#toggle)
+    * [LOOK](https://github.com/ZNetworkW/znpc-servers/wiki/commands#look)
+    * [HOLO](https://github.com/ZNetworkW/znpc-servers/wiki/commands#holo)
+    * [MIRROR](https://github.com/ZNetworkW/znpc-servers/wiki/commands#mirror)
+    * [GLOW](https://github.com/ZNetworkW/znpc-servers/wiki/commands#glow)
 * Equip
 * Customize
 * Path
