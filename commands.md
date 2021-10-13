@@ -20,7 +20,7 @@
     * [CONSOLE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#console)
     * [CHAT](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#chat)
     * [MESSAGE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#message)
-    * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Command#server)
+    * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#server)
 * Toggle
     * LOOK
     * HOLO
