@@ -132,3 +132,15 @@
 **Example:**
 
    * **`/znpcs skin 1 http://novask.in/5126623161.png`**
+
+***
+## Height
+> To change height of the hologram above NPC.
+* **`/znpcs height <id> <height>`**
+    * **`<id>`** is the NPC id.
+    * **`<height>`** is the height that hologram is set to(Default is 1).
+
+**Example:**
+
+   * **`/znpcs height 1 0.75`**
+   * **`/znpcs height 1 1.5`**
