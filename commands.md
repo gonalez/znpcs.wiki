@@ -167,3 +167,13 @@
 **Example:**
 
    * **`/znpcs action add 1 console eco give %player_name% 10`**
+
+### CHAT
+   * The <text> is the message that is sent as the player who clicked the NPC.
+* **`/znpcs action add <id> CHAT <text>`**
+    * **`<id>`** is the NPC id.
+    * **`<text>`** is the message that will be sent.
+
+**Example:**
+
+   * **`/znpcs action add 1 chat sample text`**
