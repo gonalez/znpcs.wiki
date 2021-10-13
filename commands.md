@@ -1,0 +1,134 @@
+<p align="center">
+  <img src="https://i.imgur.com/vZgf8cS.png" alt="Commands-img">
+</p>
+
+## Overview
+* [Main](https://github.com/omchoksi/ZGui/wiki/Commands#main)
+* [Create](https://github.com/omchoksi/ZGui/wiki/Commands#create)
+* [Delete](https://github.com/omchoksi/ZGui/wiki/Commands#delete)
+* [List](https://github.com/omchoksi/ZGui/wiki/Commands#list)
+* [Move](https://github.com/omchoksi/ZGui/wiki/Commands#move)
+* [Teleport](https://github.com/omchoksi/ZGui/wiki/Commands#teleport)
+* [Type](https://github.com/omchoksi/ZGui/wiki/Commands#type)
+* [Lines](https://github.com/omchoksi/ZGui/wiki/Commands#lines)
+* [Skin](https://github.com/omchoksi/ZGui/wiki/Commands#skin)
+    * [Using username](https://github.com/omchoksi/ZGui/wiki/Commands#using-username)
+    * [Using URL](https://github.com/omchoksi/ZGui/wiki/Commands#using-url)
+* Height
+* Action
+    * CMD
+    * CONSOLE
+    * CHAT
+    * MESSAGE
+    * SERVER
+* Toggle
+    * LOOK
+    * HOLO
+    * MIRROR
+    * GLOW
+* Equip
+* Customize
+* Path
+    * Create path
+    * Exit path
+    * Set Path
+* Conversation
+    * Create Conversation
+    * Remove Conversation
+    * Set conversation
+        * Click
+        * Radius
+***
+## Main
+> Displays help for the plugin.
+* **`/znpcs`**
+
+***
+## Create
+> To create a NPC.
+* **`/znpcs create <id> <type> <name>`**
+    * **`<id>`** is the NPC id.
+    * **`<type>`** is the NPC type. All NPC types are listed here.
+    * **`<name>`** is the text above the NPC.
+
+**Example:**
+
+   * **`/znpcs create 1 PLAYER jeff`**
+
+***
+## Delete
+> To delete a NPC.
+* **`/znpcs delete <id>`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs delete 1`**
+
+***
+## List
+> To list all the NPCs.
+* **`/znpcs list`**
+
+***
+## Move
+> To Move a NPC to your location.
+* **`/znpcs move <id>`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs move 1`**
+
+***
+## Teleport
+> To teleport to a NPC.
+* **`/znpcs teleport <id>`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs teleport 1`**
+
+***
+## Type
+> To Change the type of a NPC.
+* **`/znpcs type <id> <type>`**
+    * **`<id>`** is the NPC id.
+    * **`<type>`** is the NPC type. All NPC types are listed here.
+
+**Example:**
+
+   * **`/znpcs type 1 VILLAGER`**
+
+***
+## Lines
+> To change text above a NPC.
+* **`/znpcs lines <id> <text>`**
+    * **`<id>`** is the NPC id.
+    * **`<text>`** is the text that will show above the NPC.
+
+**Example:**
+
+   * **`/znpcs lines 1 line-1 line-2`**
+
+***
+## Skin
+> To Change the skin of a NPC.
+### Using username
+* **`/znpcs skin <id> <username>`**
+    * **`<id>`** is the NPC id.
+    * **`<username>`** is the username of the player whos skin will be set to the NPC.
+
+**Example:**
+
+   * **`/znpcs skin 1 Notch`**
+
+### Using URL
+* **`/znpcs skin <id> <url>`**
+    * **`<id>`** is the NPC id.
+    * **`<url>`** is the link to the skin image(should end in `.png` or `.jpg`).
+
+**Example:**
+
+   * **`/znpcs skin 1 http://novask.in/5126623161.png`**
