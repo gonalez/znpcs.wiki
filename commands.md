@@ -149,20 +149,21 @@
 ## Action
 > To set actions(commands/messages) in a NPC.
 ### CMD
-    * The command is run as the player who clicks the NPC.
+   * The command is run as the player who clicks the NPC.
 * **`/znpcs action add <id> CMD <command>`**
     * **`<id>`** is the NPC id.
-    * **`<username>`** is the username of the player whos skin will be set to the NPC.
+    * **`<command>`** is the command that will be executed.
 
 **Example:**
 
-   * **`/znpcs skin 1 Notch`**
+   * **`/znpcs action add 1 cmd menu`**
 
-### Using URL
-* **`/znpcs skin <id> <url>`**
+### CONSOLE
+   * The command is run as the console.
+* **`/znpcs action add <id> CONSOLE <command>`**
     * **`<id>`** is the NPC id.
-    * **`<url>`** is the link to the skin image(should end in `.png` or `.jpg`).
+    * **`<command>`** is the command that will be executed.
 
 **Example:**
 
-   * **`/znpcs skin 1 http://novask.in/5126623161.png`**
+   * **`/znpcs action add 1 console eco give %player_name% 10`**
