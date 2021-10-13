@@ -26,7 +26,7 @@
     * [HOLO](https://github.com/ZNetworkW/znpc-servers/wiki/commands#holo)
     * [MIRROR](https://github.com/ZNetworkW/znpc-servers/wiki/commands#mirror)
     * [GLOW](https://github.com/ZNetworkW/znpc-servers/wiki/commands#glow)
-* Equip
+* [Equip](https://github.com/ZNetworkW/znpc-servers/wiki/commands#equip)
 * Customize
 * Path
     * Create path
