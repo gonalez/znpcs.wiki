@@ -3,17 +3,17 @@
 </p>
 
 ## Overview
-* [Main](https://github.com/omchoksi/ZGui/wiki/Commands#main)
-* [Create](https://github.com/omchoksi/ZGui/wiki/Commands#create)
-* [Delete](https://github.com/omchoksi/ZGui/wiki/Commands#delete)
-* [List](https://github.com/omchoksi/ZGui/wiki/Commands#list)
-* [Move](https://github.com/omchoksi/ZGui/wiki/Commands#move)
-* [Teleport](https://github.com/omchoksi/ZGui/wiki/Commands#teleport)
-* [Type](https://github.com/omchoksi/ZGui/wiki/Commands#type)
-* [Lines](https://github.com/omchoksi/ZGui/wiki/Commands#lines)
-* [Skin](https://github.com/omchoksi/ZGui/wiki/Commands#skin)
-    * [Using username](https://github.com/omchoksi/ZGui/wiki/Commands#using-username)
-    * [Using URL](https://github.com/omchoksi/ZGui/wiki/Commands#using-url)
+* [Main](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#main)
+* [Create](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#create)
+* [Delete](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#delete)
+* [List](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#list)
+* [Move](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#move)
+* [Teleport](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#teleport)
+* [Type](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#type)
+* [Lines](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#lines)
+* [Skin](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#skin)
+    * [Using username](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#using-username)
+    * [Using URL](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#using-url)
 * Height
 * Action
     * CMD
