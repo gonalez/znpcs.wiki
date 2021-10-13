@@ -227,7 +227,7 @@
 
 **Example:**
 
-   * **`/znpcs toggle 1 MIRROR**
+   * **`/znpcs toggle 1 MIRROR`**
 
 ### GLOW
    * To toggle if the npc has the glow effect.
