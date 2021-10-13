@@ -239,3 +239,16 @@
 
    * **`/znpcs toggle 1 GLOW RED`**
    * **`/znpcs toggle 1 GLOW BLUE`**
+
+***
+## Equip
+> To equip items/armor to a NPC.
+* **`/znpcs equip <id> <slot>`**
+    * **`<id>`** is the NPC id.
+    * **`<slot>`** is slot that the item is equipped in.
+    * The <slots> are `HAND`,`OFFHAND`,`HELMET`,`CHESTPLATE`,`LEGGINGS` and `BOOTS`.
+> **NOTE:** Hold the item that you want to equip in your hand
+
+**Example:**
+
+   * **`/znpcs equip 1 HELMET`**
