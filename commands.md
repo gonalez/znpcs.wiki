@@ -252,3 +252,13 @@
 **Example:**
 
    * **`/znpcs equip 1 HELMET`**
+
+***
+## Customize
+> To customize settings for a NPC.
+* **`/znpcs customize <id> <type> <value>`**
+    * **`<id>`** is the NPC id.
+    * **`<type>`** is the type of customization.
+    * **`<value>`** is the value for the respective customization type.
+
+> **NOTE:** There are different customization type's for different NPC type's. More about them here.
