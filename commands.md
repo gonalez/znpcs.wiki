@@ -262,3 +262,36 @@
     * **`<value>`** is the value for the respective customization type.
 
 > **NOTE:** There are different customization type's for different NPC type's. More about them here.
+
+***
+## Path
+> To make a NPC move in a path.
+### Create Path
+   * To enter path creation mode.
+* **`/znpcs path create <id> <name>`**
+    * **`<id>`** is the NPC id.
+    * **`<name>`** is path name.
+
+**Example:**
+
+   * **`/znpcs path create 1 test1`**
+> **NOTE:** After running this command,Move where you want the npc to move.
+>     Then run the exit command shown below.
+
+### Exit Path
+   * To exit path creation mode.
+* **`/znpcs path exit`**
+
+**Example:**
+
+   * **`/znpcs path exit`**
+
+### Set Path
+   * To set path for a NPC.
+* **`/znpcs path set <id> <name>`**
+    * **`<id>`** is the NPC id.
+    * **`<name>`** is path name.
+
+**Example:**
+
+   * **`/znpcs path set 1 test1`**
