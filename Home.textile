@@ -1,0 +1,9 @@
+Welcome to the ZNPCS Wiki!, here you can find help and frequently asked questions about the plugin.
+
+h3. Installation
+
+* Download the plugin from the https://www.spigotmc.org/resources/znpcs-1-8-8-1-17-bungeecord-serversnpcs-open-source.80940/[Spigot page].
+* place the jar in ./plugins folder.
+* restart the server.
+
+bq. *NOTE:-* Do not place the jar file in plugins folder of the bungeecord server.
