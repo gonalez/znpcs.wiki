@@ -187,3 +187,14 @@
 **Example:**
 
    * **`/znpcs action add 1 MESSAGE Welcome`**
+
+### SERVER
+   * To send the player who clicked the NPC to another server.
+* **`/znpcs action add <id> SERVER <server>`**
+    * **`<id>`** is the NPC id.
+    * **`<server>`** is the name of server(in the bungeecord config).
+> *NOTE:* You need a bungeecord proxy to use this
+
+**Example:**
+
+   * **`/znpcs action add 1 SERVER smp`**
