@@ -28,11 +28,11 @@
     * [MIRROR](https://github.com/ZNetworkW/znpc-servers/wiki/commands#mirror)
     * [GLOW](https://github.com/ZNetworkW/znpc-servers/wiki/commands#glow)
 * [Equip](https://github.com/ZNetworkW/znpc-servers/wiki/commands#equip)
-* Customize
-* Path
-    * Create path
-    * Exit path
-    * Set Path
+* [Customize](https://github.com/ZNetworkW/znpc-servers/wiki/commands#customize)
+* [Path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#path)
+    * [Create path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#create-path)
+    * [Exit path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#exit-path)
+    * [Set Path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-path)
 * Conversation
     * Create Conversation
     * Remove Conversation
