@@ -156,7 +156,7 @@
 
 **Example:**
 
-   * **`/znpcs action add 1 cmd menu`**
+   * **`/znpcs action add 1 CMD menu`**
 
 ### CONSOLE
    * The command is run as the console.
@@ -166,14 +166,24 @@
 
 **Example:**
 
-   * **`/znpcs action add 1 console eco give %player_name% 10`**
+   * **`/znpcs action add 1 CONSOLE eco give %player_name% 10`**
 
 ### CHAT
-   * The <text> is the message that is sent as the player who clicked the NPC.
+   * To send message as the player who clicked the NPC.
 * **`/znpcs action add <id> CHAT <text>`**
     * **`<id>`** is the NPC id.
     * **`<text>`** is the message that will be sent.
 
 **Example:**
 
-   * **`/znpcs action add 1 chat sample text`**
+   * **`/znpcs action add 1 CHAT sample text`**
+
+### MESSAGE
+   * To send message to the player who clicked the NPC.
+* **`/znpcs action add <id> MESSAGE <text>`**
+    * **`<id>`** is the NPC id.
+    * **`<text>`** is the message that will be sent.
+
+**Example:**
+
+   * **`/znpcs action add 1 MESSAGE Welcome`**
