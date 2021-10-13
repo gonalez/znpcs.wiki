@@ -198,3 +198,44 @@
 **Example:**
 
    * **`/znpcs action add 1 SERVER smp`**
+
+***
+## Toggle
+> To toggle different settings for a NPC.
+### LOOK
+   * To toggle if NPC looks towards nearby players or not.
+* **`/znpcs toggle <id> LOOK`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs toggle 1 LOOK`**
+
+### HOLO
+   * To toggle the hologram above the NPC.
+* **`/znpcs toggle <id> HOLO`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs toggle 1 HOLO`**
+
+### MIRROR
+   * To toggle self skin view for a NPC.
+* **`/znpcs toggle <id> MIRROR`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs toggle 1 MIRROR**
+
+### GLOW
+   * To toggle if the npc has the glow effect.
+* **`/znpcs toggle <id> GLOW <color>`**
+    * **`<id>`** is the NPC id.
+    * **`<color>`** is the color of glowing.
+
+**Example:**
+
+   * **`/znpcs toggle 1 GLOW RED`**
+   * **`/znpcs toggle 1 GLOW BLUE`**
