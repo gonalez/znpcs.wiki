@@ -1,0 +1,23 @@
+<p align="center">
+  <img src="https://i.imgur.com/z1ogWCP.png" alt="Feature-img">
+</p>
+* Multiple Entity types
+* Skin support
+* Multiple Commands and server (bungee) actions.​
+* Cooldown for commands.
+* NPC Conversation/Dialogues
+* NPC can look at players.​
+* NPC With self skin view.​
+* NPC can walk.​
+* Customizable NPC, edit sheep color, etc.​
+* Support for URL skin
+* Live updates, you can move, change the equipment, change the hologram and more without reloads.​​
+* NPC without nametags.​
+* Glowing NPC..​
+* RGB Support
+* PlaceholderAPI support.​
+* No dependencies.​
+* Lightweight.​
+* Supports many versions from 1.8+.​
+* Open source.​
+* 100% Configurable, the plugin contains messages.yml to edit all messages​
