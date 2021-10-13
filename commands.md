@@ -193,7 +193,7 @@
 * **`/znpcs action add <id> SERVER <server>`**
     * **`<id>`** is the NPC id.
     * **`<server>`** is the name of server(in the bungeecord config).
-> *NOTE:* You need a bungeecord proxy to use this
+> **NOTE:** You need a bungeecord proxy to use this
 
 **Example:**
 
