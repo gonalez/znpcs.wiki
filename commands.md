@@ -14,13 +14,13 @@
 * [Skin](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#skin)
     * [Using username](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#using-username)
     * [Using URL](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#using-url)
-* Height
-* Action
-    * CMD
-    * CONSOLE
-    * CHAT
-    * MESSAGE
-    * SERVER
+* [Height](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#height)
+* [Action](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#action)
+    * [CMD](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#cmd)
+    * [CONSOLE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#console)
+    * [CHAT](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#chat)
+    * [MESSAGE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#message)
+    * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Command#server)
 * Toggle
     * LOOK
     * HOLO
