@@ -233,7 +233,7 @@
    * To toggle if the npc has the glow effect.
 * **`/znpcs toggle <id> GLOW <color>`**
     * **`<id>`** is the NPC id.
-    * **`<color>`** is the color of glowing.
+    * **`<color>`** is the color of glowing effect.
 
 **Example:**
 
