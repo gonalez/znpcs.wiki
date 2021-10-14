@@ -34,6 +34,7 @@
     * [Set Path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-path)
 * Conversation
     * Create Conversation
+    * Open Gui
     * Remove Conversation
     * Set conversation
         * Click
@@ -268,13 +269,12 @@
 > To make a NPC move in a path.
 ### Create Path
    * To enter path creation mode.
-* **`/znpcs path create <id> <name>`**
-    * **`<id>`** is the NPC id.
+* **`/znpcs path create <name>`**
     * **`<name>`** is path name.
 
 **Example:**
 
-   * **`/znpcs path create 1 test1`**
+   * **`/znpcs path create test1`**
 > **NOTE:** After running this command,Move where you want the npc to move.
 >     Then run the exit command shown below.
 
@@ -295,3 +295,55 @@
 **Example:**
 
    * **`/znpcs path set 1 test1`**
+
+***
+## Conversation
+> To setup conversations.
+### Create conversation
+   * To create a conversation.
+* **`/znpcs conversation create <name>`**
+    * **`<name>`** is conversation name.
+
+**Example:**
+
+   * **`/znpcs conversation create test1`**
+> **NOTE:** After running this command, use the command below.
+
+### Open Gui
+   * To open the editor gui for conversations.
+* **`/znpcs conversation gui`**
+
+**Example:**
+
+   * **`/znpcs conversation gui`**
+
+### Remove conversation
+   * To delete a conversation.
+* **`/znpcs conversation remove <name>`**
+    * **`<name>`** is conversation name.
+
+**Example:**
+
+   * **`/znpcs conversation remove test1`**
+
+### Set Conversation
+   * To set converastion for a NPC.
+####CLICK
+> Executes when the player clicks the NPC.
+* **`/znpcs conversation set <id> <name> CLICK`**
+    * **`<id>`** is the NPC id.
+    * **`<name>`** is conversation name.
+
+**Example:**
+
+   * **`/znpcs conversation set 1 test1 CLICK`**
+
+####RADIUS
+> Executes when the player is in set radius from the NPC.
+* **`/znpcs conversation set <id> <name> RADIUS`**
+    * **`<id>`** is the NPC id.
+    * **`<name>`** is conversation name.
+
+**Example:**
+
+   * **`/znpcs conversation set 1 test1 RADIUS`**
