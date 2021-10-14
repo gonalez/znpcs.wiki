@@ -328,23 +328,14 @@
 
 ### Set Conversation
    * To set converastion for a NPC.
-
-* CLICK
-> Executes when the player clicks the NPC.
-* **`/znpcs conversation set <id> <name> CLICK`**
+* **`/znpcs conversation set <id> <name> <type>`**
     * **`<id>`** is the NPC id.
     * **`<name>`** is conversation name.
-
+    * **`<type>`** is conversation type.
+    * Available conversation type's are:
+        * `CLICK` : Executes when the player clicks the NPC.
+        * `RADIUS` : Executes when the player is in set radius from the NPC.
 **Example:**
 
    * **`/znpcs conversation set 1 test1 CLICK`**
-
-* RADIUS
-> Executes when the player is in set radius from the NPC.
-* **`/znpcs conversation set <id> <name> RADIUS`**
-    * **`<id>`** is the NPC id.
-    * **`<name>`** is conversation name.
-
-**Example:**
-
    * **`/znpcs conversation set 1 test1 RADIUS`**
