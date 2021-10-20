@@ -5,7 +5,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td>/znpcs list</td>
+    <td align="center">/znpcs list</td>
     <td>-</td>
     <td>List all NPC's</td>
   </tr>
