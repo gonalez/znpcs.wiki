@@ -3,6 +3,8 @@
 
 #### [Features](https://github.com/ZNetworkW/znpc-servers/wiki/features)
 
+#### [Permissions](https://github.com/ZNetworkW/znpc-servers/wiki/Permissions)
+
 #### [Commands](https://github.com/ZNetworkW/znpc-servers/wiki/commands)
 * [Main](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#main)
 * [Create](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#create)
@@ -38,5 +40,3 @@
     * [Open Gui](https://github.com/ZNetworkW/znpc-servers/wiki/commands#open-gui)
     * [Remove Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#remove-conversation)
     * [Set conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-conversation)
-
-#### [Permissions](https://github.com/ZNetworkW/znpc-servers/wiki/Permissions)
