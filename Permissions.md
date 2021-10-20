@@ -77,7 +77,7 @@
   <tr>
     <td align="center">/znpcs teleport</td>
     <td align="center">znpcs.cmd.teleport</td>
-    <td align="center">Teleport a NPC</td>
+    <td align="center">Teleport to a NPC</td>
   </tr>
   <tr>
     <td align="center">/znpcs height</td>
