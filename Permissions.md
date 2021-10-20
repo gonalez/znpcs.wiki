@@ -7,7 +7,7 @@
   <tr>
     <td align="center">/znpcs</td>
     <td align="center">-</td>
-    <td align="center">Show help for ZNPCS</td>
+    <td align="center">Show help for ZNPC's</td>
   </tr>
   <tr>
     <td align="center">/znpcs create</td>
@@ -57,6 +57,26 @@
   <tr>
     <td align="center">/znpcs toggle</td>
     <td align="center">znpcs.cmd.toggle</td>
+    <td align="center">Toggle settings of a NPC</td>
+  </tr>
+  <tr>
+    <td align="center">/znpcs customize</td>
+    <td align="center">znpcs.cmd.customize</td>
+    <td align="center">Customize a NPC</td>
+  </tr>
+  <tr>
+    <td align="center">/znpcs create</td>
+    <td align="center">znpcs.cmd.create</td>
     <td align="center">Create new NPC</td>
+  </tr>
+  <tr>
+    <td align="center">/znpcs path</td>
+    <td align="center">znpcs.cmd.path</td>
+    <td align="center">Use path commands</td>
+  </tr>
+  <tr>
+    <td align="center">/znpcs teleport</td>
+    <td align="center">znpcs.cmd.teleport</td>
+    <td align="center">Teleport a NPC</td>
   </tr>
 </table>
