@@ -1,5 +1,42 @@
 # NPC Type's
-   *
-   *
-   *
-   *
+   * PLAYER
+   * ARMOR_STAND
+   * CREEPER
+   * BAT
+   * BLAZE
+   * CAVE_SPIDER
+   * COW
+   * CHICKEN
+   * ENDER_DRAGON
+   * ENDERMAN
+   * ENDERMITE
+   * GHAST
+   * IRON_GOLEM
+   * GIANT
+   * GUARDIAN
+   * HORSE
+   * LLAMA
+   * MAGMA_CUBE
+   * MUSHROOM_COW
+   * OCELOT
+   * PARROT
+   * PIG
+   * PANDA
+   * RABBIT
+   * POLAR_BEAR
+   * SHEEP
+   * SILVERFISH
+   * SNOWMAN
+   * SKELETON
+   * SHULKER
+   * SLIME
+   * SPIDER
+   * SQUID
+   * VILLAGER
+   * WITCH
+   * WITHER
+   * ZOMBIE
+   * WOLF
+   * FOX
+   * AXOLOTL
+   * GOAT
