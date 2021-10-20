@@ -48,7 +48,7 @@
 > To create a NPC.
 * **`/znpcs create <id> <type> <name>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the NPC type. All NPC types are listed here.
+    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/ZNetworkW/znpc-servers/wiki/Others#npc-types).
     * **`<name>`** is the text above the NPC.
 
 **Example:**
@@ -95,7 +95,7 @@
 > To Change the type of a NPC.
 * **`/znpcs type <id> <type>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the NPC type. All NPC types are listed here.
+    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/ZNetworkW/znpc-servers/wiki/Others#npc-types).
 
 **Example:**
 
