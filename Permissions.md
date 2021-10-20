@@ -10,7 +10,7 @@
     <td align="center">List all NPC's</td>
   </tr>
   <tr>
-    <td align="center">/znpcs create <id> <type> <name></td>
+    <td>/znpcs create <id> <type> <name></td>
     <td align="center">znpcs.cmd.create</td>
     <td align="center">Create new NPC</td>
   </tr>
