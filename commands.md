@@ -33,10 +33,10 @@
     * [Exit path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#exit-path)
     * [Set Path](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-path)
 * [Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#conversation)
-    * [Create Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#create_conversation)
-    * [Open Gui](https://github.com/ZNetworkW/znpc-servers/wiki/commands#open_gui)
-    * [Remove Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#remove_conversation)
-    * [Set conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set_conversation)
+    * [Create Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#create-conversation)
+    * [Open Gui](https://github.com/ZNetworkW/znpc-servers/wiki/commands#open-gui)
+    * [Remove Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#remove-conversation)
+    * [Set conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-conversation)
 
 ***
 ## Main
