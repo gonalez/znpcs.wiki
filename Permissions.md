@@ -65,11 +65,6 @@
     <td align="center">Customize a NPC</td>
   </tr>
   <tr>
-    <td align="center">/znpcs create</td>
-    <td align="center">znpcs.cmd.create</td>
-    <td align="center">Create new NPC</td>
-  </tr>
-  <tr>
     <td align="center">/znpcs path</td>
     <td align="center">znpcs.cmd.path</td>
     <td align="center">Use path commands</td>
