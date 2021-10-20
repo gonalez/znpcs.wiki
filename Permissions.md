@@ -79,4 +79,14 @@
     <td align="center">znpcs.cmd.teleport</td>
     <td align="center">Teleport a NPC</td>
   </tr>
+  <tr>
+    <td align="center">/znpcs height</td>
+    <td align="center">znpcs.cmd.height</td>
+    <td align="center">Change hologram height of a NPC</td>
+  </tr>
+  <tr>
+    <td align="center">/znpcs conversation</td>
+    <td align="center">znpcs.cmd.conversation</td>
+    <td align="center">Use conversation commands</td>
+  </tr>
 </table>
