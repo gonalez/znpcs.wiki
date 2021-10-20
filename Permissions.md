@@ -1,6 +1,3 @@
-|command|permission|description|
-|/znpcs list|-|list all npcs|
-|/znpcs create <id> <type> <name>|znpcs.cmd.create|create new npc|
 <table>
   <tr>
     <th>Command</th>
