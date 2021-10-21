@@ -43,4 +43,4 @@
 
 #### [Others](https://github.com/ZNetworkW/znpc-servers/wiki/others)
 * [NPC Type's](https://github.com/ZNetworkW/znpc-servers/wiki/others#npc-types)
-* [All `/znpcs customize` methods](https://github.com/ZNetworkW/znpc-servers/wiki/others#npc-types)
+* [All `/znpcs customize` methods](https://github.com/ZNetworkW/znpc-servers/wiki/others#all-znpcs-customize-methods)
