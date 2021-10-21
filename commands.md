@@ -261,7 +261,7 @@
     * **`<type>`** is the type of customization.
     * **`<value>`** is the value for the respective customization type.
 
-> **NOTE:** There are different customization type's for different NPC type's. More about them here.
+> **NOTE:** There are different customization type's for different NPC type's. More about them [here](https://github.com/ZNetworkW/znpc-servers/wiki/Others#all--customize-methods).
 
 ***
 ## Path
