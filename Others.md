@@ -100,3 +100,15 @@
     4. `setAge <-1/0>`
     5. `setCollarColor <BLACK/BLUE/BROWN/CYAN/GRAY/GREEN/LIGHT_BLUE/
        LIGHT_GRAY/LIME/MAGENTA/ORANGE/PINK/PURPLE/RED/WHITE/YELLOW>`
+21. FOX
+    1. `setFoxType <RED/SNOW>`
+    2. `setSitting <true/false>`
+    3. `setSleeping <true/false>`
+    4. `setAge <-1/0>`
+    5. `setCrouching <true/false>`
+22. AXOLOTL
+    1. `setVariant <BLUE/CYAN/GOLD/LUCY/WILD>`
+    2. `setAge <-1/0>`
+23. GOAT
+    1. `setScreaming <true/false>`
+    2. `setAge <-1/0>`
