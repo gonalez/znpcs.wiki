@@ -40,3 +40,7 @@
     * [Open Gui](https://github.com/ZNetworkW/znpc-servers/wiki/commands#open-gui)
     * [Remove Conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#remove-conversation)
     * [Set conversation](https://github.com/ZNetworkW/znpc-servers/wiki/commands#set-conversation)
+
+#### [Others](https://github.com/ZNetworkW/znpc-servers/wiki/others)
+* [NPC Type's](https://github.com/ZNetworkW/znpc-servers/wiki/others#npc-types)
+* [All `/znpcs customize` methods](https://github.com/ZNetworkW/znpc-servers/wiki/others#npc-types)
