@@ -44,7 +44,7 @@
 ### All -customize methods
 
 1. ARMOR_STAND
-    *`setSmall <true/false>`
+   * `setSmall <true/false>`
 `setArms <true/false>`
 2. CREEPER
 `setPowered <true/false>`
