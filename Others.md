@@ -41,7 +41,7 @@
    * AXOLOTL
    * GOAT
 
-### All -customize methods
+### All `/znpcs customize` methods
 
 1. ARMOR_STAND
     1. `setSmall <true/false>`
