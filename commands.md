@@ -258,10 +258,10 @@
 > To customize settings for a NPC.
 * **`/znpcs customize <id> <type> <value>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the type of customization.
+    * **`<type>`** is the type of customization. All customize methods [here](https://github.com/ZNetworkW/znpc-servers/wiki/Others#all-znpcs-customize-methods).
     * **`<value>`** is the value for the respective customization type.
 
-> **NOTE:** There are different customization type's for different NPC type's. More about them [here](https://github.com/ZNetworkW/znpc-servers/wiki/Others#all-znpcs-customize-methods).
+> **NOTE:** There are different customization type's for different NPC type's. 
 
 ***
 ## Path
