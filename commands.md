@@ -228,8 +228,10 @@
     * **`<id>`** is the NPC id.
     * **`<actionId>`** is the action id.
     * **`<delay>`** is the cooldown delay in seconds.
-> **NOTE:** Cooldown means the delay between using the action again.
-> ******** cooldown of 5 seconds will mean that the action can be run every 5 seconds
+> **NOTE:** cooldown means the delay between using the action again.
+
+> Cooldown of 5 seconds will mean that the action can be run every 5 seconds
+
 **Example:**
 
    * **`/znpcs action cooldown 1 0 5`**
