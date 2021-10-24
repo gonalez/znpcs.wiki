@@ -199,6 +199,15 @@
 
    * **`/znpcs action add 1 SERVER smp`**
 
+## List Actions
+> To list actions set in a NPC.
+* **`/znpcs action list <id>`**
+    * **`<id>`** is the NPC id.
+
+**Example:**
+
+   * **`/znpcs action list 1`**
+
 ***
 ## Toggle
 > To toggle different settings for a NPC.
