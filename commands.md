@@ -209,6 +209,17 @@
 
    * **`/znpcs action list 1`**
 
+## Remove Actions
+> To remove a action from a NPC.
+* **`/znpcs action remove <id> <actionId>`**
+    * **`<id>`** is the NPC id.
+    * **`<actionId>`** is the action id.
+> **NOTE:** You can find the action id using [List Actions](https://github.com/ZNetworkW/znpc-servers/wiki/commands#list-actions) command.
+
+**Example:**
+
+   * **`/znpcs action remove 1 0`**
+
 ***
 ## Toggle
 > To toggle different settings for a NPC.
