@@ -23,6 +23,7 @@
     * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#server)
 * [List Actions](https://github.com/ZNetworkW/znpc-servers/wiki/commands#list-actions)
 * [Remove Action](https://github.com/ZNetworkW/znpc-servers/wiki/commands#remove-action)
+* [Action Cooldown](https://github.com/ZNetworkW/znpc-servers/wiki/commands#action-cooldown)
 * [Toggle](https://github.com/ZNetworkW/znpc-servers/wiki/commands#toggle)
     * [LOOK](https://github.com/ZNetworkW/znpc-servers/wiki/commands#look)
     * [HOLO](https://github.com/ZNetworkW/znpc-servers/wiki/commands#holo)
@@ -220,6 +221,18 @@
 **Example:**
 
    * **`/znpcs action remove 1 0`**
+
+## Action Cooldown
+> To set cooldown for an action in a NPC.
+* **`/znpcs action cooldown <id> <actionId> <delay>`**
+    * **`<id>`** is the NPC id.
+    * **`<actionId>`** is the action id.
+    * **`<delay>`** is the cooldown delay in seconds.
+> **NOTE:** Cooldown means the delay between using the action again.
+> ******** cooldown of 5 seconds will mean that the action can be run every 5 seconds
+**Example:**
+
+   * **`/znpcs action cooldown 1 0 5`**
 
 ***
 ## Toggle
