@@ -21,6 +21,7 @@
     * [CHAT](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#chat)
     * [MESSAGE](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#message)
     * [SERVER](https://github.com/ZNetworkW/znpc-servers/wiki/Commands#server)
+* [List Actions](https://github.com/ZNetworkW/znpc-servers/wiki/commands#list-actions)
 * [Toggle](https://github.com/ZNetworkW/znpc-servers/wiki/commands#toggle)
     * [LOOK](https://github.com/ZNetworkW/znpc-servers/wiki/commands#look)
     * [HOLO](https://github.com/ZNetworkW/znpc-servers/wiki/commands#holo)
