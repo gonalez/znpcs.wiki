@@ -211,7 +211,7 @@
    * **`/znpcs action list 1`**
 
 ## Remove Action
-> To remove a action from a NPC.
+> To remove an action from a NPC.
 * **`/znpcs action remove <id> <actionId>`**
     * **`<id>`** is the NPC id.
     * **`<actionId>`** is the action id.
