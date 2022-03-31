@@ -241,41 +241,41 @@
 > To toggle different settings for a NPC.
 ### LOOK
    * To toggle if NPC looks towards nearby players or not.
-* **`/znpcs toggle <id> LOOK`**
+* **`/znpcs toggle <id> look`**
     * **`<id>`** is the NPC id.
 
 **Example:**
 
-   * **`/znpcs toggle 1 LOOK`**
+   * **`/znpcs toggle 1 look`**
 
 ### HOLO
    * To toggle the hologram above the NPC.
-* **`/znpcs toggle <id> HOLO`**
+* **`/znpcs toggle <id> holo`**
     * **`<id>`** is the NPC id.
 
 **Example:**
 
-   * **`/znpcs toggle 1 HOLO`**
+   * **`/znpcs toggle 1 holo`**
 
 ### MIRROR
    * To toggle self skin view for a NPC.
-* **`/znpcs toggle <id> MIRROR`**
+* **`/znpcs toggle <id> mirror`**
     * **`<id>`** is the NPC id.
 
 **Example:**
 
-   * **`/znpcs toggle 1 MIRROR`**
+   * **`/znpcs toggle 1 mirror`**
 
 ### GLOW
    * To toggle if the npc has the glow effect.
-* **`/znpcs toggle <id> GLOW <color>`**
+* **`/znpcs toggle <id> glow <color>`**
     * **`<id>`** is the NPC id.
     * **`<color>`** is the color of glowing effect.
 
 **Example:**
 
-   * **`/znpcs toggle 1 GLOW RED`**
-   * **`/znpcs toggle 1 GLOW BLUE`**
+   * **`/znpcs toggle 1 glow RED`**
+   * **`/znpcs toggle 1 glow BLUE`**
 
 ***
 ## Equip
