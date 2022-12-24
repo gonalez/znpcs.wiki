@@ -3,43 +3,43 @@
 </p>
 
 ## Overview
-* [Main](https://github.com/gonalez/znpc-old/wiki/Commands#main)
-* [Create](https://github.com/gonalez/znpc-old/wiki/Commands#create)
-* [Delete](https://github.com/gonalez/znpc-old/wiki/Commands#delete)
-* [List](https://github.com/gonalez/znpc-old/wiki/Commands#list)
-* [Move](https://github.com/gonalez/znpc-old/wiki/Commands#move)
-* [Teleport](https://github.com/gonalez/znpc-old/wiki/Commands#teleport)
-* [Type](https://github.com/gonalez/znpc-old/wiki/Commands#type)
-* [Lines](https://github.com/gonalez/znpc-old/wiki/Commands#lines)
-* [Skin](https://github.com/gonalez/znpc-old/wiki/Commands#skin)
-    * [Using username](https://github.com/gonalez/znpc-old/wiki/Commands#using-username)
-    * [Using URL](https://github.com/gonalez/znpc-old/wiki/Commands#using-url)
-* [Height](https://github.com/gonalez/znpc-old/wiki/Commands#height)
-* [Action](https://github.com/gonalez/znpc-old/wiki/Commands#action)
-    * [CMD](https://github.com/gonalez/znpc-old/wiki/Commands#cmd)
-    * [CONSOLE](https://github.com/gonalez/znpc-old/wiki/Commands#console)
-    * [CHAT](https://github.com/gonalez/znpc-old/wiki/Commands#chat)
-    * [MESSAGE](https://github.com/gonalez/znpc-old/wiki/Commands#message)
-    * [SERVER](https://github.com/gonalez/znpc-old/wiki/Commands#server)
-* [List Actions](https://github.com/gonalez/znpc-old/wiki/commands#list-actions)
-* [Remove Action](https://github.com/gonalez/znpc-old/wiki/commands#remove-action)
-* [Action Cooldown](https://github.com/gonalez/znpc-old/wiki/commands#action-cooldown)
-* [Toggle](https://github.com/gonalez/znpc-old/wiki/commands#toggle)
-    * [LOOK](https://github.com/gonalez/znpc-old/wiki/commands#look)
-    * [HOLO](https://github.com/gonalez/znpc-old/wiki/commands#holo)
-    * [MIRROR](https://github.com/gonalez/znpc-old/wiki/commands#mirror)
-    * [GLOW](https://github.com/gonalez/znpc-old/wiki/commands#glow)
-* [Equip](https://github.com/gonalez/znpc-old/wiki/commands#equip)
-* [Customize](https://github.com/gonalez/znpc-old/wiki/commands#customize)
-* [Path](https://github.com/gonalez/znpc-old/wiki/commands#path)
-    * [Create path](https://github.com/gonalez/znpc-old/wiki/commands#create-path)
-    * [Exit path](https://github.com/gonalez/znpc-old/wiki/commands#exit-path)
-    * [Set Path](https://github.com/gonalez/znpc-old/wiki/commands#set-path)
-* [Conversation](https://github.com/gonalez/znpc-old/wiki/commands#conversation)
-    * [Create Conversation](https://github.com/gonalez/znpc-old/wiki/commands#create-conversation)
-    * [Open Gui](https://github.com/gonalez/znpc-old/wiki/commands#open-gui)
-    * [Remove Conversation](https://github.com/gonalez/znpc-old/wiki/commands#remove-conversation)
-    * [Set conversation](https://github.com/gonalez/znpc-old/wiki/commands#set-conversation)
+* [Main](https://github.com/gonalez/znpcs-old/wiki/Commands#main)
+* [Create](https://github.com/gonalez/znpcs-old/wiki/Commands#create)
+* [Delete](https://github.com/gonalez/znpcs-old/wiki/Commands#delete)
+* [List](https://github.com/gonalez/znpcs-old/wiki/Commands#list)
+* [Move](https://github.com/gonalez/znpcs-old/wiki/Commands#move)
+* [Teleport](https://github.com/gonalez/znpcs-old/wiki/Commands#teleport)
+* [Type](https://github.com/gonalez/znpcs-old/wiki/Commands#type)
+* [Lines](https://github.com/gonalez/znpcs-old/wiki/Commands#lines)
+* [Skin](https://github.com/gonalez/znpcs-old/wiki/Commands#skin)
+    * [Using username](https://github.com/gonalez/znpcs-old/wiki/Commands#using-username)
+    * [Using URL](https://github.com/gonalez/znpcs-old/wiki/Commands#using-url)
+* [Height](https://github.com/gonalez/znpcs-old/wiki/Commands#height)
+* [Action](https://github.com/gonalez/znpcs-old/wiki/Commands#action)
+    * [CMD](https://github.com/gonalez/znpcs-old/wiki/Commands#cmd)
+    * [CONSOLE](https://github.com/gonalez/znpcs-old/wiki/Commands#console)
+    * [CHAT](https://github.com/gonalez/znpcs-old/wiki/Commands#chat)
+    * [MESSAGE](https://github.com/gonalez/znpcs-old/wiki/Commands#message)
+    * [SERVER](https://github.com/gonalez/znpcs-old/wiki/Commands#server)
+* [List Actions](https://github.com/gonalez/znpcs-old/wiki/commands#list-actions)
+* [Remove Action](https://github.com/gonalez/znpcs-old/wiki/commands#remove-action)
+* [Action Cooldown](https://github.com/gonalez/znpcs-old/wiki/commands#action-cooldown)
+* [Toggle](https://github.com/gonalez/znpcs-old/wiki/commands#toggle)
+    * [LOOK](https://github.com/gonalez/znpcs-old/wiki/commands#look)
+    * [HOLO](https://github.com/gonalez/znpcs-old/wiki/commands#holo)
+    * [MIRROR](https://github.com/gonalez/znpcs-old/wiki/commands#mirror)
+    * [GLOW](https://github.com/gonalez/znpcs-old/wiki/commands#glow)
+* [Equip](https://github.com/gonalez/znpcs-old/wiki/commands#equip)
+* [Customize](https://github.com/gonalez/znpcs-old/wiki/commands#customize)
+* [Path](https://github.com/gonalez/znpcs-old/wiki/commands#path)
+    * [Create path](https://github.com/gonalez/znpcs-old/wiki/commands#create-path)
+    * [Exit path](https://github.com/gonalez/znpcs-old/wiki/commands#exit-path)
+    * [Set Path](https://github.com/gonalez/znpcs-old/wiki/commands#set-path)
+* [Conversation](https://github.com/gonalez/znpcs-old/wiki/commands#conversation)
+    * [Create Conversation](https://github.com/gonalez/znpcs-old/wiki/commands#create-conversation)
+    * [Open Gui](https://github.com/gonalez/znpcs-old/wiki/commands#open-gui)
+    * [Remove Conversation](https://github.com/gonalez/znpcs-old/wiki/commands#remove-conversation)
+    * [Set conversation](https://github.com/gonalez/znpcs-old/wiki/commands#set-conversation)
 
 ***
 ## Main
@@ -51,7 +51,7 @@
 > To create a NPC.
 * **`/znpcs create <id> <type> <name>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/gonalez/znpc-old/wiki/Others#npc-types).
+    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/gonalez/znpcs-old/wiki/Others#npc-types).
     * **`<name>`** is the text above the NPC.
 
 **Example:**
@@ -98,7 +98,7 @@
 > To Change the type of a NPC.
 * **`/znpcs type <id> <type>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/gonalez/znpc-old/wiki/Others#npc-types).
+    * **`<type>`** is the NPC type. All NPC types are listed [here](https://github.com/gonalez/znpcs-old/wiki/Others#npc-types).
 
 **Example:**
 
@@ -216,7 +216,7 @@
 * **`/znpcs action remove <id> <actionId>`**
     * **`<id>`** is the NPC id.
     * **`<actionId>`** is the action id.
-> **NOTE:** You can find the action id using [List Actions](https://github.com/gonalez/znpc-old/wiki/commands#list-actions) command.
+> **NOTE:** You can find the action id using [List Actions](https://github.com/gonalez/znpcs-old/wiki/commands#list-actions) command.
 
 **Example:**
 
@@ -295,7 +295,7 @@
 > To customize settings for a NPC.
 * **`/znpcs customize <id> <type> <value>`**
     * **`<id>`** is the NPC id.
-    * **`<type>`** is the type of customization. All customize methods [here](https://github.com/gonalez/znpc-old/wiki/Others#all-znpcs-customize-methods).
+    * **`<type>`** is the type of customization. All customize methods [here](https://github.com/gonalez/znpcs-old/wiki/Others#all-znpcs-customize-methods).
     * **`<value>`** is the value for the respective customization type.
 
 > **NOTE:** There are different customization type's for different NPC type's. 
