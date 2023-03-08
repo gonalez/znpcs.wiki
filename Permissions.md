@@ -17,7 +17,7 @@
   <tr>
     <td align="center">/znpcs delete</td>
     <td align="center">znpcs.cmd.delete</td>
-    <td align="center">Dekete a NPC</td>
+    <td align="center">Delete a NPC</td>
   </tr>
   <tr>
     <td align="center">/znpcs list</td>
