@@ -1,2 +1,1 @@
-Pipoquinha rainha da ptaria
-what
+WHAT IS THIS AND WHY IS THE WIKI DELETED??????? 
