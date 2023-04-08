@@ -14,7 +14,9 @@
 * [Skin](https://github.com/gonalez/znpcs/wiki/Commands#skin)
     * [Using username](https://github.com/gonalez/znpcs/wiki/Commands#using-username)
     * [Using URL](https://github.com/gonalez/znpcs/wiki/Commands#using-url)
-* [Height](https://github.com/gonalez/znpcs/wiki/Commands#height)
+* [Height](https://github.com/gonalez/znpcs/wiki/Commands#he
+![Exit](https://user-images.githubusercontent.com/128324862/230730829-0a3d0ae2-ff10-495c-96ca-ed090a3dabc1.png)
+ight)
 * [Action](https://github.com/gonalez/znpcs/wiki/Commands#action)
     * [CMD](https://github.com/gonalez/znpcs/wiki/Commands#cmd)
     * [CONSOLE](https://github.com/gonalez/znpcs/wiki/Commands#console)
