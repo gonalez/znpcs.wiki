@@ -153,78 +153,78 @@
 > To set actions(commands/messages) in a NPC.
 ### CMD
    * The command is run as the player who clicks the NPC.
-* **`/znpcs action add <id> CMD <command>`**
+* **`/znpcs action <id> add CMD <command>`**
     * **`<id>`** is the NPC id.
     * **`<command>`** is the command that will be executed.
 
 **Example:**
 
-   * **`/znpcs action add 1 CMD menu`**
+   * **`/znpcs action <id> add CMD menu`**
 
 ### CONSOLE
    * The command is run as the console.
-* **`/znpcs action add <id> CONSOLE <command>`**
+* **`/znpcs action <id> add CONSOLE <command>`**
     * **`<id>`** is the NPC id.
     * **`<command>`** is the command that will be executed.
 
 **Example:**
 
-   * **`/znpcs action add 1 CONSOLE eco give %player_name% 10`**
+   * **`/znpcs action <id> add CONSOLE eco give %player_name% 10`**
 
 ### CHAT
    * To send message as the player who clicked the NPC.
-* **`/znpcs action add <id> CHAT <text>`**
+* **`/znpcs action <id> add CHAT <text>`**
     * **`<id>`** is the NPC id.
     * **`<text>`** is the message that will be sent.
 
 **Example:**
 
-   * **`/znpcs action add 1 CHAT sample text`**
+   * **`/znpcs action <id> add CHAT sample text`**
 
 ### MESSAGE
    * To send message to the player who clicked the NPC.
-* **`/znpcs action add <id> MESSAGE <text>`**
+* **`/znpcs action <id> add MESSAGE <text>`**
     * **`<id>`** is the NPC id.
     * **`<text>`** is the message that will be sent.
 
 **Example:**
 
-   * **`/znpcs action add 1 MESSAGE Welcome`**
+   * **`/znpcs action <id> add MESSAGE Welcome`**
 
 ### SERVER
    * To send the player who clicked the NPC to another server.
-* **`/znpcs action add <id> SERVER <server>`**
+* **`/znpcs action <id> add SERVER <server>`**
     * **`<id>`** is the NPC id.
     * **`<server>`** is the name of server(in the bungeecord config).
 > **NOTE:** You need a bungeecord proxy to use this
 
 **Example:**
 
-   * **`/znpcs action add 1 SERVER smp`**
+   * **`/znpcs action <id> add SERVER smp`**
 
 ## List Actions
 > To list actions set in a NPC.
-* **`/znpcs action list <id>`**
+* **`/znpcs action <id> list`**
     * **`<id>`** is the NPC id.
 
 **Example:**
 
-   * **`/znpcs action list 1`**
+   * **`/znpcs action <id> list`**
 
 ## Remove Action
 > To remove an action from a NPC.
-* **`/znpcs action remove <id> <actionId>`**
+* **`/znpcs action <id> remove <actionId>`**
     * **`<id>`** is the NPC id.
     * **`<actionId>`** is the action id.
 > **NOTE:** You can find the action id using [List Actions](https://github.com/gonalez/znpc-servers/wiki/commands#list-actions) command.
 
 **Example:**
 
-   * **`/znpcs action remove 1 0`**
+   * **`/znpcs action <id> remove 0`**
 
 ## Action Cooldown
 > To set cooldown for an action in a NPC.
-* **`/znpcs action cooldown <id> <actionId> <delay>`**
+* **`/znpcs action <id> cooldown <actionId> <delay>`**
     * **`<id>`** is the NPC id.
     * **`<actionId>`** is the action id.
     * **`<delay>`** is the cooldown delay in seconds.
@@ -234,7 +234,7 @@
 
 **Example:**
 
-   * **`/znpcs action cooldown 1 0 5`**
+   * **`/znpcs action <id> cooldown 0 5`**
 
 ***
 ## Toggle
